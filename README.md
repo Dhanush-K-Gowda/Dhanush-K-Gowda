@@ -6,10 +6,10 @@ AI software engineer in Bengaluru. I build agent systems and care about the ungl
 
 - [**jothe-ai**](https://github.com/Dhanush-K-Gowda/jothe-ai) — an always-on personal assistant on Claude Code. Talks over Telegram, remembers in markdown, dreams at 3am. Queue/worker/runner split, MCP tools, sandboxed execution, 44 tests. [jothe.dhanushk.online](https://jothe.dhanushk.online)
 - [**hermit-code**](https://github.com/Dhanush-K-Gowda/hermit-code) — a small, fast coding agent in Rust that edits files, runs commands, and verifies the code works, using free OpenRouter models.
+- **Inference engineering** — learning it hands-on: llama.cpp benchmarking, KV cache, quantization, serving. Next build: a trace-replay model router (local Qwen vs cloud, cost/latency/quality Pareto).
 
 **Also**
 
-- [**ai-model-recommendation-engine**](https://github.com/Dhanush-K-Gowda/ai-model-recommendation-engine) — ingests LLM traces, analyses cost/latency per application, recommends model switches. Django + React + TypeScript.
 - [**hf-tok**](https://github.com/Dhanush-K-Gowda/hf-tok) — discover AI models in a TikTok-like feed.
 - Foundations from scratch: [transformer](https://github.com/Dhanush-K-Gowda/transformer-scratch), [LoRA](https://github.com/Dhanush-K-Gowda/LoRA-Implementation), [a basic kernel in C/asm](https://github.com/Dhanush-K-Gowda/Basic-Kernel).
 
